@@ -1,8 +1,8 @@
 name: "EngieFetcher"
-version: "0.1.0"
+version: "0.4.0"
 slug: engiefetcher
 description: "Relevés journaliers ENGIE, coût TTC et température"
-url: https://github.com/philfer/EngieFetcher
+url: https://github.com/philfer/glitteringprizes-ha
 arch:
   - aarch64
   - amd64

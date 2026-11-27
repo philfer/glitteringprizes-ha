@@ -1,3 +1,2 @@
 # EngieFetcher
-
-Application privée. Nécessite accès à ghcr.io/philfer/engiefetcher. Configuration via le panneau web Ingress. Les secrets et archives sont conservés dans /data. Aucun port HTTP n'est publié. Trois capteurs MQTT pour le compte actif. Le renouvellement de session web est manuel dans cette version.
+Application privée, Ingress administrateur. Multi-comptes avec archives distinctes et trois capteurs MQTT pour le contrat actif. Authentification ENGIE mobile (Okta, SMS/e-mail/TOTP selon facteurs disponibles), renouvellement de jeton, choix de contrat, session web de secours. Le mobile doit encore être validé sur les endpoints web exacts de coût et température ; aucun coût estimé ne remplace le TTC ENGIE. Graphiques 7/30/90/365 jours et historique complet, dates originales. Secrets persistants dans /data, jamais GitHub. Aucun port HTTP publié.
