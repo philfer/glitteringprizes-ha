@@ -1,3 +1,8 @@
+## 0.5.15
+- Réutilisation du même MFA pour enregistrer, lorsque ENGIE l’autorise, les jetons mobiles renouvelables en plus de la session web.
+- Bascule automatique du compte vers le mode mobile lorsque ces jetons ont été obtenus.
+- Diagnostic d’authentification limité aux noms/domaines/chemins des cookies, sans aucune valeur ni jeton.
+
 ## 0.5.14
 - Enregistrement persistant de l’e-mail et du mot de passe ENGIE dans le répertoire privé `/data` de l’application (fichier en mode `0600`).
 - Réutilisation automatique des identifiants enregistrés lorsque le champ mot de passe est laissé vide.
