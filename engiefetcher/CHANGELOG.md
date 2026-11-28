@@ -1,3 +1,10 @@
+## 0.5.11
+
+- Utilisation d'une identité navigateur cohérente sur toute la chaîne OAuth web
+  ENGIE : autorisation, redirections, callback et création du cookie.
+- Diagnostic par étape du passage MFA vers la session web, sans contenu de réponse
+  ni secret dans l'interface ou les journaux.
+
 ## 0.5.10
 
 - Diagnostic sûr de l'étape d'authentification primaire ENGIE : identifiants refusés,
