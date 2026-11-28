@@ -1,3 +1,10 @@
+## 0.5.6
+
+- Retour à l’identité Android 10.28.0 réellement documentée par `ha-engie-api` 0.2.1.
+- Interrogation prioritaire de l’historique mobile, sans appel web préalable refusé.
+- Second essai sûr avec l’identité d’appel `PARTICULIERS_ANDROID` utilisée par le cookie client ENGIE.
+- Aucun calcul ni estimation du coût TTC : les composantes exactes restent obligatoires.
+
 ## 0.5.5
 
 - Appel direct de l'endpoint mobile journalier afin de ne plus masquer les refus ENGIE.
