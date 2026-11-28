@@ -1,3 +1,10 @@
+## 0.5.8
+
+- Validation immédiate de la session web contre l’endpoint ENGIE `gazJour` avant tout stockage local.
+- Revalidation manuelle d’une session enregistrée, avec historique de test et sans journaliser les cookies.
+- Normalisation stricte de l’en-tête Cookie et refus des commandes curl ou en-têtes complets.
+- Diagnostic confirmé : les jetons OAuth mobiles seuls ne constituent pas une session web ENGIE.
+
 ## 0.5.7
 
 - Appel des endpoints web exacts avec les cookies OAuth ENGIE, sans en-têtes mobiles incompatibles.
