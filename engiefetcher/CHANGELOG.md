@@ -1,3 +1,9 @@
+## 0.5.7
+
+- Appel des endpoints web exacts avec les cookies OAuth ENGIE, sans en-têtes mobiles incompatibles.
+- Conservation du repli mobile et diagnostic distinct entre refus web et refus mobile.
+- Les mots de passe, jetons, cookies et corps d’erreur ne sont jamais journalisés.
+
 ## 0.5.6
 
 - Retour à l’identité Android 10.28.0 réellement documentée par `ha-engie-api` 0.2.1.
