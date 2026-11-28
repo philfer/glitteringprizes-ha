@@ -1,3 +1,8 @@
+## 0.5.16
+- Ajout d’une connexion mobile MFA dédiée utilisant intégralement le flux OAuth Android officiel de `ha-engie-api`.
+- Conservation séparée des sessions web et mobile, avec sélection explicite du canal utilisé pour la synchronisation.
+- Les identifiants locaux déjà enregistrés sont réutilisés : seul le code MFA reste à saisir.
+
 ## 0.5.15
 - Réutilisation du même MFA pour enregistrer, lorsque ENGIE l’autorise, les jetons mobiles renouvelables en plus de la session web.
 - Bascule automatique du compte vers le mode mobile lorsque ces jetons ont été obtenus.
