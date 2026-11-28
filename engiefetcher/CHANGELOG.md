@@ -1,3 +1,10 @@
+## 0.5.10
+
+- Diagnostic sûr de l'étape d'authentification primaire ENGIE : identifiants refusés,
+  protection de sécurité, limitation temporaire ou indisponibilité du service.
+- Le corps de réponse Okta et les secrets restent masqués ; seul le code HTTP utile
+  au dépannage peut être affiché.
+
 ## 0.5.9
 
 - Authentification directe avec le client OAuth web officiel ENGIE et son callback `auth-ws`.
