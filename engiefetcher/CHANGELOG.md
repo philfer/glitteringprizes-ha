@@ -1,3 +1,8 @@
+## 0.5.4
+
+- Limitation du premier chargement mobile à la fenêtre maximale de 400 jours acceptée par ENGIE.
+- Conservation d'au moins 31 jours lors des synchronisations incrémentales.
+
 ## 0.5.3
 
 - Validation réelle du MFA SMS et découverte du contrat gaz depuis Home Assistant.
