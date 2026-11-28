@@ -1,3 +1,22 @@
+## 0.5.3
+
+- Validation réelle du MFA SMS et découverte du contrat gaz depuis Home Assistant.
+- Repli automatique sur l'historique journalier mobile ENGIE lorsque les jetons mobiles sont refusés par les endpoints web.
+- Conservation exclusive des coûts TTC et abonnements effectivement retournés par ENGIE ; synchronisation refusée si un coût requis manque.
+- Dates originales ENGIE et températures mobiles conservées dans l'archive par contrat.
+
+## 0.5.2
+
+- Alignement de l'identité mobile sur l'application ENGIE Android 10.31.1.
+- Diagnostic d'authentification précis sans exposer identifiants, jetons ou réponses ENGIE.
+- Conservation du parcours MFA et des données persistantes lors de la mise à jour.
+
+## 0.5.1
+
+- Normalisation automatique des noms de comptes locaux (espaces, majuscules et accents).
+- Messages de validation explicites dans l'interface Ingress.
+- Validation réelle de la connexion à Mosquitto depuis Home Assistant.
+
 ## 0.5.0
 - Interface Ingress responsive avec pages Synthèse, Comptes ENGIE, MQTT, Synchronisations, Journal et Graphiques.
 - Historique persistant des 250 dernières synchronisations et publications MQTT.
