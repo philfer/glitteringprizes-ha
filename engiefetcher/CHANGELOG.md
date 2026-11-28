@@ -1,3 +1,11 @@
+## 0.5.13
+
+- Sélection des cookies conforme au navigateur selon le domaine et le chemin de
+  l'endpoint `/maconso-ws`.
+- Exclusion des cookies limités au callback `/auth-ws`, qui pouvaient masquer la
+  session destinée aux données de consommation.
+- Gestion automatique du Cookie lors de l'appel `creation-cookie`.
+
 ## 0.5.12
 
 - Reproduction exacte du double encodage du paramètre OAuth `state` effectué par
