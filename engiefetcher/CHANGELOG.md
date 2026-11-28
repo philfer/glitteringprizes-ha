@@ -1,3 +1,9 @@
+## 0.5.12
+
+- Reproduction exacte du double encodage du paramètre OAuth `state` effectué par
+  le JavaScript officiel ENGIE.
+- Correction du callback HTTP 400 observé après validation réussie du code MFA.
+
 ## 0.5.11
 
 - Utilisation d'une identité navigateur cohérente sur toute la chaîne OAuth web
