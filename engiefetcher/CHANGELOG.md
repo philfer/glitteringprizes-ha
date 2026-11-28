@@ -1,3 +1,8 @@
+## 0.5.14
+- Enregistrement persistant de l’e-mail et du mot de passe ENGIE dans le répertoire privé `/data` de l’application (fichier en mode `0600`).
+- Réutilisation automatique des identifiants enregistrés lorsque le champ mot de passe est laissé vide.
+- Le mot de passe n’est jamais renvoyé dans l’interface ni inscrit dans les journaux ; ajout d’une commande d’effacement dédiée.
+
 ## 0.5.13
 
 - Sélection des cookies conforme au navigateur selon le domaine et le chemin de
