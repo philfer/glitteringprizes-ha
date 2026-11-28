@@ -1,3 +1,9 @@
+## 0.5.5
+
+- Appel direct de l'endpoint mobile journalier afin de ne plus masquer les refus ENGIE.
+- Validation stricte des champs de consommation, coût TTC, abonnement et date avant archivage.
+- Diagnostics non sensibles distincts pour refus HTTP, historique vide et coût exact manquant.
+
 ## 0.5.4
 
 - Limitation du premier chargement mobile à la fenêtre maximale de 400 jours acceptée par ENGIE.
