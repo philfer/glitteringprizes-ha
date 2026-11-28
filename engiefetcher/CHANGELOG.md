@@ -1,3 +1,10 @@
+## 0.5.9
+
+- Authentification directe avec le client OAuth web officiel ENGIE et son callback `auth-ws`.
+- Le parcours e-mail/mot de passe/MFA crée maintenant une session `PARTICULIERS_WEB` persistante sans copie manuelle de cookie.
+- Les cookies restent exclusivement dans `/data`, avec permissions restrictives, et ne sont jamais journalisés.
+- Conservation du mode mobile comme diagnostic de compatibilité, sans estimation des coûts TTC.
+
 ## 0.5.8
 
 - Validation immédiate de la session web contre l’endpoint ENGIE `gazJour` avant tout stockage local.
