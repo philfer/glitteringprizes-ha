@@ -1,3 +1,12 @@
+## 0.5.23
+
+- Persistance locale en mode `0600` des cookies mobiles créés pendant le MFA,
+  afin que la restauration du jeton conserve la session attendue par ENGIE.
+- Recréation du cookie de session lorsqu’aucun cookie mobile sauvegardé n’existe
+  et mise à jour du fichier après renouvellement du jeton.
+- Protection anti-boucle : aucun nouveau SMS MFA n’est envoyé lorsqu’une session
+  créée depuis moins de dix minutes est encore refusée.
+
 ## 0.5.22
 
 - Envoi systématique du code postal requis par l’historique journalier ENGIE ;
