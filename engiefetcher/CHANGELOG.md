@@ -1,3 +1,11 @@
+## 0.5.20
+
+- Alignement de l’identité réseau sur l’application Android ENGIE 10.31.1
+  actuellement distribuée, tout en conservant le même parcours OAuth officiel.
+- Diagnostic en lecture seule des routes contrat, relevé et historique mensuel
+  après un refus journalier ; seuls les statuts HTTP sont affichés, jamais les
+  réponses, identifiants, cookies ou jetons.
+
 ## 0.5.19
 
 - Repli automatique de la fenêtre d’historique mobile ENGIE de 400 à 365, 90
