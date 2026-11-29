@@ -1,3 +1,13 @@
+## 0.5.21
+
+- Journal technique local des requêtes et réponses ENGIE, consultable dans la
+  page Journal avec le statut, la route et le corps de réponse masqué.
+- Masquage récursif des jetons, cookies, e-mail, références client, contrats et
+  longues valeurs d’identification avant toute écriture ; rotation du fichier
+  local et aucune publication de ces données sur GitHub.
+- Renouvellement forcé du jeton puis second essai lorsque les routes de contrôle
+  répondent HTTP 401 ou 403.
+
 ## 0.5.20
 
 - Alignement de l’identité réseau sur l’application Android ENGIE 10.31.1
