@@ -1,3 +1,12 @@
+## 0.5.22
+
+- Envoi systématique du code postal requis par l’historique journalier ENGIE ;
+  suppression des variantes désormais rejetées par HTTP 400.
+- Détection explicite de `SEC_KO_EXPIRATION` après renouvellement du jeton.
+- Réauthentification mobile automatique à partir des identifiants stockés dans
+  `/data` et envoi du MFA SMS lorsque ENGIE l’exige. Aucun secret n’est ajouté
+  aux journaux ni au dépôt.
+
 ## 0.5.21
 
 - Journal technique local des requêtes et réponses ENGIE, consultable dans la
