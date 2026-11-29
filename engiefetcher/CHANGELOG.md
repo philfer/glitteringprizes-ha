@@ -1,3 +1,19 @@
+## 0.5.19
+
+- Repli automatique de la fenêtre d’historique mobile ENGIE de 400 à 365, 90
+  puis 31 jours lorsque le service refuse une période trop longue (HTTP 400).
+- Conservation des dates et montants TTC exacts renvoyés par ENGIE ; aucune
+  estimation n’est introduite par ce repli.
+
+## 0.5.18
+- Poursuite automatique vers les variantes de passerelle suivantes lorsqu'ENGIE refuse une forme d'appel par HTTP 400.
+- Les erreurs serveur inattendues restent immédiatement visibles et aucune donnée approximative n'est produite.
+
+## 0.5.17
+- Compatibilité avec les variantes de passerelle ENGIE pour l'historique gaz quotidien.
+- Essais sécurisés des identités d'appel Android et web, avec et sans filtre postal selon la politique appliquée au compte.
+- Les relevés restent obligatoirement issus de l'historique quotidien ENGIE avec consommation, coût TTC et abonnement exacts ; aucune estimation n'est ajoutée.
+
 ## 0.5.16
 - Ajout d’une connexion mobile MFA dédiée utilisant intégralement le flux OAuth Android officiel de `ha-engie-api`.
 - Conservation séparée des sessions web et mobile, avec sélection explicite du canal utilisé pour la synchronisation.
